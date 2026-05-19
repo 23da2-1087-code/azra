@@ -1,0 +1,17 @@
+{
+  "java.import.gradle.enabled": false,
+  "java.configuration.updateBuildConfiguration": "disabled",
+  "gradle.nestedProjects": false,
+  "java.import.exclusions": [
+    "**/Ex/**",
+    "**/fashion_store/**"
+  ],
+  "files.watcherExclude": {
+    "**/Ex/**": true,
+    "**/fashion_store/**": true
+  },
+  "search.exclude": {
+    "**/Ex/**": true,
+    "**/fashion_store/**": true
+  }
+}

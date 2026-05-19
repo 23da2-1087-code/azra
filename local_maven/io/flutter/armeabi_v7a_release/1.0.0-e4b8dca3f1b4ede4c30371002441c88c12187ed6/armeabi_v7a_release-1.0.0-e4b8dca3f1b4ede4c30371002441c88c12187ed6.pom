@@ -1,0 +1,7 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>io.flutter</groupId>
+  <artifactId>armeabi_v7a_release</artifactId>
+  <version>1.0.0-e4b8dca3f1b4ede4c30371002441c88c12187ed6</version>
+  <packaging>jar</packaging>
+</project>

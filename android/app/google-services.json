@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "495628207597",
+    "project_id": "azra-text",
+    "storage_bucket": "azra-text.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:495628207597:android:3a309f2ce1ac9acdfe53e4",
+        "android_client_info": {
+          "package_name": "azra.text.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARilRuitBhUsHkjl_Y7apCdttkHQ3BA94"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
